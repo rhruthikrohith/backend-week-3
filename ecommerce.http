@@ -1,0 +1,45 @@
+POST  http://127.0.0.1:4000/prod-api/products
+Content-Type: application/json
+
+{
+    "name":"efnnfm",
+    "price":234,
+    "brand":"derfol"
+}
+
+###
+POST  http://127.0.0.1:4000/user-api/user
+Content-Type: application/json
+
+{
+    "name":"dfdf",
+    "email":"jhugfhjjkdddndjesmrrhi",
+    "password":"sjbjsbcjb"
+}
+
+###
+POST  http://127.0.0.1:4000/user-api/users
+Content-Type: application/json
+
+{
+    "name":"dfdf",
+    "email":"shdkkk",
+    "password":"ddd"
+}
+
+###
+POST  http://127.0.0.1:4000/user-api/usersemail
+Content-Type: application/json
+
+{
+  "name": "dfdf",
+  "email": "jjkjkj",
+  "password": "dfkndfn",
+  "cart": []
+}
+
+###
+PUT http://127.0.0.1:4000/user-api/user-cart/user-id/6980a7927001827c39c0e3fb/product-id/6980a78d7001827c39c0e3f9
+
+###
+GET http://127.0.0.1:4000/user-api/users/69817cddd3edf8d488f3ff66
